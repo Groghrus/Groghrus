@@ -21,9 +21,8 @@ focus:       Building scalable UI components & admin panels
 drive:       Enjoy fixing bugs, refactoring legacy, and smooth UIs
 ```
 
-I build production web applications with **React** and **TypeScript**. I specialize in **complex admin panels**, **data-heavy dashboards**, and **migrating legacy code** to modern stacks. I created a custom UI Kit (50+ components) adopted company-wide that cut time-to-market by 30%.
+I build production web applications with **React** and **TypeScript**. I specialize in **complex admin panels**, **data-heavy dashboards**, and **migrating legacy code** to modern stacks.
 
-Outside of work: car mechanics, cycling, fitness.
 
 ---
 
