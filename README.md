@@ -28,7 +28,7 @@ I build production web applications with **React** and **TypeScript**. I special
 
 ## 💼 Experience
 
-### 🔉🎧 Crystal Sound · Frontend Developer
+### 🔉🎧 Radiofid Systems · Frontend Developer
 *Jul 2022 — Apr 2026 · 3 yrs 10 mos*
 
 > B2B/B2C product line: GPS audio-tour platform, multi-tenant ERP for equipment rental & logistics, event management system.
